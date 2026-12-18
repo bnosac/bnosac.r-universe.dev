@@ -1,8 +1,53 @@
 [
   {
+    "package": "audio.cohere",
+    "maintainer": "Jan Wijffels <jwijffels@bnosac.be>",
+    "url": "https://github.com/bnosac/audio.cohere"
+  },
+  {
+    "package": "audio.opus",
+    "maintainer": "Jan Wijffels <jwijffels@bnosac.be>",
+    "url": "https://github.com/bnosac/audio.opus"
+  },
+  {
+    "package": "audio.transcribe",
+    "maintainer": "Jan Wijffels <jwijffels@bnosac.be>",
+    "url": "https://github.com/bnosac/audio.transcribe"
+  },
+  {
+    "package": "audio.tstt",
+    "maintainer": "Jan Wijffels <jwijffels@bnosac.be>",
+    "url": "https://github.com/bnosac/audio.tstt"
+  },
+  {
+    "package": "audio.vadsilero",
+    "maintainer": "Jan Wijffels <jwijffels@bnosac.be>",
+    "url": "https://github.com/bnosac/audio.vadsilero"
+  },
+  {
+    "package": "audio.vadwebrtc",
+    "maintainer": "Jan Wijffels <jwijffels@bnosac.be>",
+    "url": "https://github.com/bnosac/audio.vadwebrtc"
+  },
+  {
+    "package": "audio.whisper",
+    "maintainer": "Jan Wijffels <jwijffels@bnosac.be>",
+    "url": "https://github.com/bnosac/audio.whisper"
+  },
+  {
+    "package": "BelgiumMaps.StatBel",
+    "maintainer": "Jan Wijffels <jwijffels@bnosac.be>",
+    "url": "https://github.com/bnosac/BelgiumMaps.StatBel"
+  },
+  {
     "package": "BTM",
     "maintainer": "Jan Wijffels <jwijffels@bnosac.be>",
     "url": "https://github.com/bnosac/btm"
+  },
+  {
+    "package": "crfsuite",
+    "maintainer": "Jan Wijffels <jwijffels@bnosac.be>",
+    "url": "https://github.com/bnosac/crfsuite"
   },
   {
     "package": "cronR",
@@ -10,9 +55,29 @@
     "url": "https://github.com/bnosac/cronr"
   },
   {
+    "package": "deepwalker",
+    "maintainer": "Jan Wijffels <jwijffels@bnosac.be>",
+    "url": "https://github.com/bnosac/deepwalker"
+  },
+  {
+    "package": "dlib",
+    "maintainer": "Jan Wijffels <jwijffels@bnosac.be>",
+    "url": "https://github.com/bnosac/dlib"
+  },
+  {
     "package": "doc2vec",
     "maintainer": "Jan Wijffels <jwijffels@bnosac.be>",
     "url": "https://github.com/bnosac/doc2vec"
+  },
+  {
+    "package": "GAlogger",
+    "maintainer": "Jan Wijffels <jwijffels@bnosac.be>",
+    "url": "https://github.com/bnosac/GAlogger"
+  },
+  {
+    "package": "golgotha",
+    "maintainer": "Jan Wijffels <jwijffels@bnosac.be>",
+    "url": "https://github.com/bnosac/golgotha"
   },
   {
     "package": "image.CannyEdges",
@@ -39,6 +104,24 @@
     "subdir": "image.CornerDetectionHarris"
   },
   {
+    "package": "image.darknet",
+    "maintainer": "Jan Wijffels <jwijffels@bnosac.be>",
+    "url": "https://github.com/bnosac/image",
+    "subdir": "image.darknet"
+  },
+  {
+    "package": "image.DenoiseNLMeans",
+    "maintainer": "Jan Wijffels <jwijffels@bnosac.be>",
+    "url": "https://github.com/bnosac/image",
+    "subdir": "image.DenoiseNLMeans"
+  },
+  {
+    "package": "image.dlib",
+    "maintainer": "Jan Wijffels <jwijffels@bnosac.be>",
+    "url": "https://github.com/bnosac/image",
+    "subdir": "image.dlib"
+  },
+  {
     "package": "image.libfacedetection",
     "maintainer": "Jan Wijffels <jwijffels@bnosac.be>",
     "url": "https://github.com/bnosac/image",
@@ -49,6 +132,12 @@
     "maintainer": "Jan Wijffels <jwijffels@bnosac.be>",
     "url": "https://github.com/bnosac/image",
     "subdir": "image.LineSegmentDetector"
+  },
+  {
+    "package": "image.OpenPano",
+    "maintainer": "Jan Wijffels <jwijffels@bnosac.be>",
+    "url": "https://github.com/bnosac/image",
+    "subdir": "image.OpenPano"
   },
   {
     "package": "image.Otsu",
@@ -62,6 +151,26 @@
     "url": "https://github.com/bnosac/nametagger"
   },
   {
+    "package": "pattern.nlp",
+    "maintainer": "Jan Wijffels <jwijffels@bnosac.be>",
+    "url": "https://github.com/bnosac/pattern.nlp"
+  },
+  {
+    "package": "plr.utils",
+    "maintainer": "Jan Wijffels <jwijffels@bnosac.be>",
+    "url": "https://github.com/bnosac/plr.utils"
+  },
+  {
+    "package": "RDRPOSTagger",
+    "maintainer": "Jan Wijffels <jwijffels@bnosac.be>",
+    "url": "https://github.com/bnosac/RDRPOSTagger"
+  },
+  {
+    "package": "ruimtehol",
+    "maintainer": "Jan Wijffels <jwijffels@bnosac.be>",
+    "url": "https://github.com/bnosac/ruimtehol"
+  },
+  {
     "package": "sentencepiece",
     "maintainer": "Jan Wijffels <jwijffels@bnosac.be>",
     "url": "https://github.com/bnosac/sentencepiece"
@@ -70,6 +179,11 @@
     "package": "spark.sas7bdat",
     "maintainer": "Jan Wijffels <jwijffels@bnosac.be>",
     "url": "https://github.com/bnosac/spark.sas7bdat"
+  },
+  {
+    "package": "taskscheduleR",
+    "maintainer": "Jan Wijffels <jwijffels@bnosac.be>",
+    "url": "https://github.com/bnosac/taskscheduleR"
   },
   {
     "package": "textplot",
@@ -95,6 +209,11 @@
     "package": "udpipe",
     "maintainer": "Jan Wijffels <jwijffels@bnosac.be>",
     "url": "https://github.com/bnosac/udpipe"
+  },
+  {
+    "package": "wavesurfer",
+    "maintainer": "Jan Wijffels <jwijffels@bnosac.be>",
+    "url": "https://github.com/bnosac/wavesurfer"
   },
   {
     "package": "word2vec",
